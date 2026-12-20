@@ -2,21 +2,13 @@
   "_aide": "Géré depuis la page (bouton Alertes). Une notification part UNIQUEMENT quand un créneau se libère à une des dates indiquées, dans la plage horaire. clubs vide = tous.",
   "alertes": [
     {
-      "de": "17:00",
+      "de": "17:30",
       "a": "21:00",
       "duree_min": 60,
-      "clubs": [
-        "Green Club",
-        "Urban Padel",
-        "Padel Parc Préverenges",
-        "Centre Fairplay",
-        "Padel One Echandens",
-        "Padel Parc Etoy"
-      ],
+      "clubs": [],
       "sans_simple": true,
-      "actif": true,
       "dates": [
-        "2026-12-01"
+        "2026-12-23"
       ]
     }
   ]
